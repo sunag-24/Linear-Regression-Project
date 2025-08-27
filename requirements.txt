@@ -1,0 +1,9 @@
+
+**Typical requirements:**
+- numpy
+- pandas
+- matplotlib
+- scikit-learn
+
+If `requirements.txt` is missing, you can install manually:
+
