@@ -83,7 +83,4 @@ The data is in `Studyhours.csv`:
 - Loss curve showing model improvement
 - Final prediction and residuals visualization
 
----
-
-## 🏗️ Folder Structure
 
